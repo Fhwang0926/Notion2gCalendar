@@ -23,7 +23,7 @@
     "@google-cloud/local-auth": "^2.1.1",
     "@notionhq/client": "^2.2.8",
     "googleapis": "105",
-    "lodash": "^4.17.21",
+    "lodash": "^4.17.23",
     "moment-timezone": "^0.5.43"
   }
 }
